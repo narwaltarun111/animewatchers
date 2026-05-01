@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="AntiGravity Fitness membership plans — Basic, Pro, and Elite tiers to match your goals and budget.">
+    <title>Membership Plans | AntiGravity Fitness</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">⚡</div>
+                <div class="logo-text">Anti<span>Gravity</span></div>
+            </a>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="plans.html" class="nav-link active">Plans</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="support.html" class="nav-link">Support</a>
+                <a href="plans.html"><button class="btn-nav">Join Now</button></a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="page-hero-bg"
+            style="background-image:url('https://images.unsplash.com/photo-1571019613576-2b22c76fd955?w=1600&q=80')">
+        </div>
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1>Membership <span class="text-gradient">Plans</span></h1>
+            <p>Choose the plan that fits your journey. No contracts, no hidden fees — just results.</p>
+        </div>
+    </section>
+
+    <!-- PLANS -->
+    <section class="plans-section">
+        <div class="container">
+            <div class="plans-grid">
+
+                <!-- Basic -->
+                <div class="plan-card fade-in" style="position:relative">
+                    <div class="plan-name">Basic</div>
+                    <div class="plan-price-row">
+                        <span class="plan-currency">$</span>
+                        <span class="plan-price">29</span>
+                        <span class="plan-period">/month</span>
+                    </div>
+                    <p class="plan-desc">Perfect for beginners looking to build a consistent workout habit.</p>
+                    <div class="plan-divider"></div>
+                    <div class="plan-features">
+                        <div class="plan-feature"><span class="feature-check">✓</span> Access to gym floor</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Cardio equipment</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Locker room access</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Free WiFi</div>
+                        <div class="plan-feature"><span class="feature-check inactive">—</span><span
+                                style="color:var(--text-muted)">Group classes</span></div>
+                        <div class="plan-feature"><span class="feature-check inactive">—</span><span
+                                style="color:var(--text-muted)">Personal training</span></div>
+                        <div class="plan-feature"><span class="feature-check inactive">—</span><span
+                                style="color:var(--text-muted)">Recovery lab</span></div>
+                    </div>
+                    <button class="btn btn-outline btn-plan">Get Started</button>
+                </div>
+
+                <!-- Pro (Featured) -->
+                <div class="plan-card featured fade-in" style="position:relative">
+                    <div class="plan-badge">Most Popular</div>
+                    <div class="plan-name">Pro</div>
+                    <div class="plan-price-row">
+                        <span class="plan-currency">$</span>
+                        <span class="plan-price">59</span>
+                        <span class="plan-period">/month</span>
+                    </div>
+                    <p class="plan-desc">For dedicated athletes who want the full AntiGravity experience.</p>
+                    <div class="plan-divider"></div>
+                    <div class="plan-features">
+                        <div class="plan-feature"><span class="feature-check">✓</span> Everything in Basic</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Unlimited group classes</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Nutrition guidance</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Progress tracking app</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Guest passes (2/month)</div>
+                        <div class="plan-feature"><span class="feature-check inactive">—</span><span
+                                style="color:var(--text-muted)">Personal training</span></div>
+                        <div class="plan-feature"><span class="feature-check inactive">—</span><span
+                                style="color:var(--text-muted)">Recovery lab</span></div>
+                    </div>
+                    <button class="btn btn-primary btn-plan">Get Started</button>
+                </div>
+
+                <!-- Elite -->
+                <div class="plan-card fade-in" style="position:relative">
+                    <div class="plan-name">Elite</div>
+                    <div class="plan-price-row">
+                        <span class="plan-currency">$</span>
+                        <span class="plan-price">99</span>
+                        <span class="plan-period">/month</span>
+                    </div>
+                    <p class="plan-desc">The ultimate tier — everything we offer, without limits.</p>
+                    <div class="plan-divider"></div>
+                    <div class="plan-features">
+                        <div class="plan-feature"><span class="feature-check">✓</span> Everything in Pro</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> 4× personal training / month
+                        </div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Recovery lab (cryo & sauna)</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Priority class booking</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Exclusive member events</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Free merchandise quarterly</div>
+                        <div class="plan-feature"><span class="feature-check">✓</span> Unlimited guest passes</div>
+                    </div>
+                    <button class="btn btn-outline btn-plan">Get Started</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-logo">
+                        <div class="footer-logo-icon">⚡</div>
+                        <span>Anti<span style="color:var(--neon-blue)">Gravity</span></span>
+                    </div>
+                    <p class="footer-tagline">Defy Limits. Defy Gravity. Join thousands who are rewriting the rules of
+                        fitness.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link">Home</a>
+                        <a href="plans.html" class="footer-link">Membership</a>
+                        <a href="contact.html" class="footer-link">Contact Us</a>
+                        <a href="support.html" class="footer-link">Support</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Services</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Strength Training</a>
+                        <a href="#" class="footer-link">Cardio Zone</a>
+                        <a href="#" class="footer-link">Personal Training</a>
+                        <a href="#" class="footer-link">Group Classes</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contact</h4>
+                    <div class="footer-links">
+                        <span class="footer-link">📍 123 Gravity Lane, NY</span>
+                        <span class="footer-link">📞 +1 (555) 123-4567</span>
+                        <span class="footer-link">✉️ info@antigravityfitness.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 <span>AntiGravity Fitness</span>. All rights reserved.</p>
+                <div class="footer-bottom-links" style="display:flex;gap:24px">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="script.js"></script>
+    <script
+        src="https://www.chatbase.co/embed.min.js"
+        chatbotId="RJvmBJr6pR23f1x5mYL3x"
+        domain="www.chatbase.co"
+        defer>
+    </script>
+</body>
+
+</html>

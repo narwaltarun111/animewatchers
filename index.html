@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Watchers | Discover Your Next Favorite Anime</title>
+    <meta name="description" content="Discover the best anime rankings, new releases, and community discussions on Anime Watchers.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav id="main-nav">
+        <div class="container nav-content">
+            <a href="#" class="logo">Anime Watchers</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#rankings">Rankings</a></li>
+                <li><a href="#new-releases">New Releases</a></li>
+                <li><a href="#community">Community</a></li>
+            </ul>
+            <div class="search-container">
+                <i class="fa fa-search" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-dim);"></i>
+                <input type="text" id="anime-search" class="search-input" placeholder="Search anime...">
+            </div>
+            <button class="btn btn-primary" style="margin-left: 1rem;">Login</button>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content animate-in">
+            <span class="badge">#1 Trending This Week</span>
+            <h1 class="glow-text">Jujutsu Kaisen Season 2</h1>
+            <p>Dive into the Shibuya Incident arc where curses and sorcerers clash in the heart of Tokyo. Experience the most intense battles of the decade.</p>
+            <div style="display: flex; gap: 1rem;">
+                <button class="btn btn-primary"><i class="fa fa-play"></i> Watch Now</button>
+                <button class="btn glass"><i class="fa fa-plus"></i> Add to List</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 4rem;">
+        
+        <section id="trending">
+            <div class="section-title">
+                <h2><i class="fa fa-fire" style="color: var(--primary-color);"></i> Trending Now</h2>
+                <a href="#" style="color: var(--secondary-color); text-decoration: none;">View All</a>
+            </div>
+            <div class="anime-grid" id="trending-grid"></div>
+        </section>
+
+        <section id="rankings">
+            <div class="section-title">
+                <h2><i class="fa fa-trophy" style="color: #ffd700;"></i> Top Rankings</h2>
+                <div class="tabs" style="display: flex; gap: 1rem;">
+                    <button class="btn glass active" data-filter="all">All Time</button>
+                    <button class="btn glass" data-filter="seasonal">Seasonal</button>
+                    <button class="btn glass" data-filter="movies">Movies</button>
+                </div>
+            </div>
+            <div class="anime-grid" id="ranking-grid"></div>
+        </section>
+
+        <section id="new-releases">
+            <div class="section-title">
+                <h2><i class="fa fa-calendar-alt" style="color: var(--secondary-color);"></i> New Releases</h2>
+            </div>
+            <div class="anime-grid" id="new-releases-grid"></div>
+        </section>
+
+        <section id="community" class="comments-section">
+            <div class="section-title">
+                <h2><i class="fa fa-comments"></i> Community Discussion</h2>
+            </div>
+            <div class="glass comment-input-group">
+                <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Join the conversation</h3>
+                <textarea id="comment-input" rows="4" placeholder="What's on your mind?"></textarea>
+                <div style="display: flex; justify-content: flex-end;">
+                    <button class="btn btn-primary" id="post-comment">Post Comment</button>
+                </div>
+            </div>
+            <div class="comment-list" id="comment-display"></div>
+        </section>
+
+    </main>
+
+    <!-- Modal for Anime Details -->
+    <div id="anime-modal" class="modal-overlay">
+        <div class="modal-content glass animate-in">
+            <button class="modal-close">&times;</button>
+            <div id="modal-body-content"></div>
+        </div>
+    </div>
+
+    <footer style="padding: 4rem 0; border-top: 1px solid var(--surface-border); margin-top: 4rem; text-align: center;">
+        <div class="container">
+            <div class="logo" style="margin-bottom: 1rem;">Anime Watchers</div>
+            <p style="color: var(--text-dim); max-width: 600px; margin: 0 auto 2rem;">Your ultimate destination for discovering, tracking, and discussing anime. Built with passion for the anime community.</p>
+            <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem;">
+                <a href="#" style="color: var(--text-dim); font-size: 1.5rem;"><i class="fab fa-twitter"></i></a>
+                <a href="#" style="color: var(--text-dim); font-size: 1.5rem;"><i class="fab fa-discord"></i></a>
+                <a href="#" style="color: var(--text-dim); font-size: 1.5rem;"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p style="color: var(--text-dim); font-size: 0.9rem;">&copy; 2026 Anime Watchers. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        window.chatbaseConfig = {
+            showFloatingInitialMessages: true,
+            floatingInitialMessagesDelay: 1,
+            // Attempting to set initial messages via config
+            initialMessages: [
+                "Hi! I'm Light, your personal anime guide.",
+                "Looking for the latest anime hits of all time or a recommendation?",
+                "Ask me anything!"
+            ]
+        };
+    </script>
+    <script
+        src="https://www.chatbase.co/embed.min.js"
+        chatbotId="LAFSMTw1q9zYtLmPuIzjf"
+        domain="www.chatbase.co"
+        defer>
+    </script>
+    <script>
+        // Fallback: Using the API to set messages if config doesn't catch it
+        window.addEventListener('load', () => {
+            const initChat = () => {
+                if (window.chatbase && typeof window.chatbase === 'function') {
+                    window.chatbase("setInitialMessages", [
+                        "Hi! I'm Light, your personal anime guide.",
+                        "Looking for the latest anime hits of all time or a recommendation?",
+                        "Ask me anything!"
+                    ]);
+                } else if (window.chatbase && window.chatbase.setInitialMessages) {
+                    window.chatbase.setInitialMessages([
+                        "Hi! I'm Light, your personal anime guide.",
+                        "Looking for the latest anime hits of all time or a recommendation?",
+                        "Ask me anything!"
+                    ]);
+                }
+            };
+            setTimeout(initChat, 1000); // Small delay to ensure script initialization
+        });
+    </script>
+
+    <!-- Hidden Knowledge Base for Chatbot Crawling -->
+    <div id="chatbot-knowledge" style="display: none;">
+        <h3>Anime Categories & Recommendations</h3>
+        <p>Trending Anime: Attack on Titan, Demon Slayer, Frieren.</p>
+        <p>Top Rankings: One Piece, Spy x Family, Your Name (Movie).</p>
+        <p>New Releases: Solo Leveling, Blue Lock.</p>
+        <p>Recommendations: For action, try Jujutsu Kaisen or Attack on Titan. For adventure, One Piece. For emotion, Your Name.</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Get in touch with AntiGravity Fitness — visit us, call, email, or fill out our contact form.">
+    <title>Contact Us | AntiGravity Fitness</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">⚡</div>
+                <div class="logo-text">Anti<span>Gravity</span></div>
+            </a>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="plans.html" class="nav-link">Plans</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="support.html" class="nav-link">Support</a>
+                <a href="plans.html"><button class="btn-nav">Join Now</button></a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="page-hero-bg"
+            style="background-image:url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=1600&q=80')">
+        </div>
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1>Get In <span class="text-gradient">Touch</span></h1>
+            <p>Have a question or ready to start? We'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-layout">
+
+                <!-- Info Column -->
+                <div class="fade-in-left">
+                    <h2 class="contact-info-title">Let's <span class="text-gradient">Connect</span></h2>
+                    <p class="contact-info-text">Whether you're looking for membership info, want to book a tour, or
+                        just have a quick question — we're here for you.</p>
+
+                    <div class="contact-info-items">
+                        <div class="contact-info-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <div class="contact-detail-label">Address</div>
+                                <div class="contact-detail-value">123 Gravity Lane, Suite 100<br>New York, NY 10001
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <div class="contact-detail-label">Phone</div>
+                                <div class="contact-detail-value">+1 (555) 123-4567</div>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <div class="contact-detail-label">Email</div>
+                                <div class="contact-detail-value">info@antigravityfitness.com</div>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon">🕐</div>
+                            <div>
+                                <div class="contact-detail-label">Hours</div>
+                                <div class="contact-detail-value">Mon – Fri: 5 AM – 11 PM<br>Sat – Sun: 7 AM – 9 PM
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-title">Follow Us</div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <div class="contact-form-card fade-in-right">
+                    <h3 class="form-title">Send Us a Message</h3>
+                    <p class="form-subtitle">Fill out the form below and we'll get back to you within 24 hours.</p>
+                    <form id="contactForm" class="form-grid">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Name</label>
+                            <input class="form-input" type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email</label>
+                            <input class="form-input" type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone</label>
+                            <input class="form-input" type="tel" id="phone" placeholder="+1 (555) 000-0000">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="subject">Subject</label>
+                            <input class="form-input" type="text" id="subject" placeholder="Membership inquiry">
+                        </div>
+                        <div class="form-group full-width">
+                            <label class="form-label" for="message">Message</label>
+                            <textarea class="form-textarea" id="message" placeholder="Tell us what you need..."
+                                required></textarea>
+                        </div>
+                        <div class="form-group full-width">
+                            <button type="submit" class="btn btn-primary form-submit">Send Message <i
+                                    class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Map -->
+            <div class="map-card fade-in">
+                <div class="map-placeholder">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095928287!2d-73.9930184!3d40.7484409!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1633023222539"
+                        allowfullscreen="" loading="lazy" title="Gym Location Map"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-logo">
+                        <div class="footer-logo-icon">⚡</div>
+                        <span>Anti<span style="color:var(--neon-blue)">Gravity</span></span>
+                    </div>
+                    <p class="footer-tagline">Defy Limits. Defy Gravity. Join thousands who are rewriting the rules of
+                        fitness.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link">Home</a>
+                        <a href="plans.html" class="footer-link">Membership</a>
+                        <a href="contact.html" class="footer-link">Contact Us</a>
+                        <a href="support.html" class="footer-link">Support</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Services</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Strength Training</a>
+                        <a href="#" class="footer-link">Cardio Zone</a>
+                        <a href="#" class="footer-link">Personal Training</a>
+                        <a href="#" class="footer-link">Group Classes</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contact</h4>
+                    <div class="footer-links">
+                        <span class="footer-link">📍 123 Gravity Lane, NY</span>
+                        <span class="footer-link">📞 +1 (555) 123-4567</span>
+                        <span class="footer-link">✉️ info@antigravityfitness.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 <span>AntiGravity Fitness</span>. All rights reserved.</p>
+                <div class="footer-bottom-links" style="display:flex;gap:24px">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="script.js"></script>
+    <script
+        src="https://www.chatbase.co/embed.min.js"
+        chatbotId="RJvmBJr6pR23f1x5mYL3x"
+        domain="www.chatbase.co"
+        defer>
+    </script>
+</body>
+
+</html>
